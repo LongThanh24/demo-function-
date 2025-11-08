@@ -1,0 +1,40 @@
+/* Style guide tokens */
+:root{
+  --font-sans: 'Istok Web', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  --color-bg: #f8fafc;
+  --color-card: #ffffff;
+  --color-primary: #1a73e8;
+  --color-primary-600: #1557b0;
+  --color-accent: #de265d;
+  --color-text: #0f172a;
+  --radius: 10px;
+  --shadow-sm: 0 2px 6px rgba(2,6,23,0.08);
+  --space-1: 8px;
+  --space-2: 16px;
+  --space-3: 24px;
+}
+
+/* Global utilities */
+*{box-sizing:border-box}
+html,body{height:100%;font-family:var(--font-sans);background:var(--color-bg);color:var(--color-text);}
+
+.container-center{display:flex;align-items:center;justify-content:center}
+
+.btn{display:inline-block;padding:0.75rem 1rem;border-radius:6px;background:var(--color-primary);color:#fff;border:none;cursor:pointer}
+.btn:active{transform:translateY(1px)}
+
+.input{width:100%;padding:0.65rem;border:1px solid #e6e9ee;border-radius:6px}
+
+.card{background:var(--color-card);border-radius:var(--radius);box-shadow:var(--shadow-sm);padding:var(--space-3)}
+
+/* Auth layout */
+.auth-wrapper{min-height:100vh;display:grid;grid-template-columns:1fr 420px}
+.auth-hero{display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg, rgba(26,115,232,0.06) 0%, rgba(222,38,93,0.02) 100%);padding:2rem}
+.auth-hero img{max-width:100%;height:auto;border-radius:8px}
+.auth-panel{display:flex;align-items:center;justify-content:center;padding:3rem}
+
+@media (max-width:900px){
+  .auth-wrapper{grid-template-columns:1fr;}
+  .auth-hero{display:none}
+  .auth-panel{padding:2rem}
+}

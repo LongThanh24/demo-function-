@@ -1,0 +1,188 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+
+.desktop {
+  overflow: hidden;
+  background: linear-gradient(
+    180deg,
+    rgba(250, 250, 255, 1) 0%,
+    rgba(250, 250, 255, 0) 100%
+  );
+  width: 100%;
+  min-width: 1440px;
+  height: 1024px;
+  position: relative;
+}
+
+.desktop .ellipse {
+  position: absolute;
+  top: -14px;
+  left: 543px;
+  width: 1046px;
+  height: 1059px;
+}
+
+.desktop .frame {
+  position: absolute;
+  top: 191px;
+  left: 712px;
+  width: 708px;
+  height: 599px;
+}
+
+.desktop .group {
+  position: absolute;
+  width: 266px;
+  height: 187px;
+  top: 297px;
+  left: 74px;
+}
+
+/* Form styling */
+.form-group {
+  position: relative;
+  width: 383px;
+  left: 118px;
+  top: 571px;
+}
+
+.input-field {
+  position: relative;
+  margin-bottom: 42px;
+}
+
+.input-field input {
+  width: 100%;
+  height: 54px;
+  background-color: #fff9f9;
+  border-radius: 10px;
+  border: 1px solid #000000;
+  padding: 0 15px;
+  font-family: "Istok Web-Bold", Helvetica;
+  font-size: 16px;
+  color: #000000;
+}
+
+.input-field label {
+  position: absolute;
+  left: 26px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: "Istok Web-Bold", Helvetica;
+  font-weight: 700;
+  color: #969090;
+  font-size: 16px;
+  pointer-events: none;
+  transition: 0.3s;
+}
+
+.input-field input:focus + label,
+.input-field input:not(:placeholder-shown) + label {
+  top: -20px;
+  left: 10px;
+  font-size: 14px;
+  background: #fff9f9;
+  padding: 0 5px;
+}
+
+/* Button styling */
+.rectangle-2 {
+  width: 380px;
+  background-color: #2525ad;
+  height: 54px;
+  border-radius: 10px;
+  border: 1px solid #000000;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.rectangle-2:hover {
+  background-color: #1b1b7a;
+}
+
+.text-wrapper-3 {
+  font-family: "Istok Web-Bold", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+/* Brand styling */
+.brand {
+  position: absolute;
+  top: 313px;
+  left: 350px;
+}
+
+.text-wrapper-4,
+.text-wrapper-5,
+.text-wrapper-6,
+.text-wrapper-7 {
+  font-family: "Istok Web-Bold", Helvetica;
+  font-weight: 700;
+  font-size: 48px;
+  letter-spacing: 0;
+  line-height: normal;
+  white-space: nowrap;
+}
+
+.text-wrapper-5 {
+  color: #de265d;
+}
+
+.text-wrapper-4 {
+  position: absolute;
+  left: 30px;
+  color: #000000;
+}
+
+.text-wrapper-6 {
+  position: absolute;
+  top: 54px;
+  color: #000000;
+}
+
+.text-wrapper-7 {
+  position: absolute;
+  top: 112px;
+  color: #000000;
+}
+
+/* Password visibility toggle */
+.eye {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.vector {
+  width: 20px;
+  height: 20px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1440px) {
+  .desktop {
+    min-width: 100%;
+    height: 100vh;
+  }
+  
+  .frame, .ellipse {
+    display: none;
+  }
+  
+  .form-group {
+    position: relative;
+    width: 90%;
+    max-width: 383px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+  
+  .brand {
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+  }
+}
